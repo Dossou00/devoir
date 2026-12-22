@@ -1,0 +1,39 @@
+.t{
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    background-color: brown;
+    border: 10px;
+    border-radius: 10px;
+    padding: 50px;
+}
+.t0{
+    text-align: center;
+    padding: 20px 80px;
+}
+.t1{
+    text-align: center;
+    padding: 20px 20px;
+    background-color: white;
+    border: 10px;
+    border-radius: 10px;
+}
+body{
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    padding: 100px 100px;
+}
+table{
+    border-collapse: collapse;
+    width: 2px;
+    height: 10px;
+}
+th, td {
+    padding: 4px;
+    border: 2px solid black;
+    text-align: center;
+    background-color: white;
+    font-style: 13px;
+}
