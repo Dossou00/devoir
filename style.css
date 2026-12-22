@@ -37,3 +37,8 @@ th, td {
     background-color: white;
     font-style: 13px;
 }
+#En{
+    background-color: aqua;
+    border: 5px;
+    border-radius: 10px;
+}
